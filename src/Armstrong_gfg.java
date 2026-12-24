@@ -5,7 +5,6 @@ public class Armstrong_gfg {
             int temp = n;
             int count = 0;
             int sum = 0;
-
             while (temp > 0) {
                 count++;
                 temp = temp / 10;
@@ -13,19 +12,14 @@ public class Armstrong_gfg {
 
             while (n > 0) {
                 int rem = n % 10;
-
                 sum = sum + (int) Math.pow(rem, count);
-
                 n = n / 10;
             }
-
             return sum == original;
         }
 
         public static void main(String[] args) {
-
             int n = 153;
-
             System.out.println(armstrongNumber(n));
         }
     }
